@@ -98,10 +98,7 @@
         "itemListElement": [
           {"@type": "Offer", "name": "Day Pass", "price": "220", "priceCurrency": "THB", "description": "Sauna, ice bath, outdoor pool and community spaces for one day"},
           {"@type": "Offer", "name": "10-Pass Package", "price": "2000", "priceCurrency": "THB"},
-          {"@type": "Offer", "name": "Wellness Voucher 1,000 THB", "price": "1000", "priceCurrency": "THB", "description": "Valid 3 months, usable across several visits"},
-          {"@type": "Offer", "name": "Wellness Voucher 2,000 THB", "price": "2000", "priceCurrency": "THB", "description": "Valid 3 months, usable across several visits"},
-          {"@type": "Offer", "name": "Wellness Voucher 3,000 THB", "price": "3000", "priceCurrency": "THB", "description": "Valid 3 months, usable across several visits"},
-          {"@type": "Offer", "name": "Wellness Voucher 5,000 THB", "price": "5000", "priceCurrency": "THB", "description": "Valid 3 months, usable across several visits"}
+          {"@type": "Offer", "name": "Wellness Voucher 1,000 THB", "price": "1000", "priceCurrency": "THB", "description": "Valid 3 months, usable across several visits; buy multiple at checkout"}
         ]
       },
       "sameAs": [
@@ -282,7 +279,7 @@ nav{
 
 
 /* ────────────────── VOUCHERS ────────────────── */
-.v-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;max-width:1000px;margin:2.5rem auto 0}
+.v-grid{display:grid;grid-template-columns:minmax(0,340px);justify-content:center;margin:2.5rem auto 0}
 .v-card{background:var(--white);border:1px solid rgba(45,90,61,.14);border-radius:16px;padding:1.9rem 1.25rem 1.5rem;text-align:center;display:flex;flex-direction:column;align-items:center;position:relative;transition:transform .2s,box-shadow .2s}
 .v-card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(45,90,61,.12)}
 .v-card.v-pop{border:2px solid var(--terra)}
@@ -296,8 +293,6 @@ nav{
 .v-pop .v-btn{background:var(--terra)}
 .v-pop .v-btn:hover{background:var(--terra2)}
 .v-points{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.6rem;margin-top:2rem;font-size:.8rem;color:var(--muted)}
-@media(max-width:900px){.v-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:420px){.v-grid{grid-template-columns:1fr}}
 
 /* ────────────────── BAND ────────────────── */
 .band{
@@ -726,32 +721,14 @@ footer a:hover{color:#fff}
     <div class="fa" style="text-align:center;max-width:620px;margin:0 auto">
       <div class="sec-label">Gift &middot; Save &middot; Share</div>
       <h2 class="sec-title">Wellness <em>Vouchers</em></h2>
-      <p class="sec-body" style="margin:.85rem auto 0">Buy a voucher online and enjoy the sauna, ice bath and lakeside pool whenever you like &mdash; spread across several visits, or give it to someone who needs a reset.</p>
+      <p class="sec-body" style="margin:.85rem auto 0">Buy a ฿1,000 voucher online and enjoy the sauna, ice bath and lakeside pool whenever you like &mdash; spread across several visits, or give it to someone who needs a reset. Need more? Add as many as you like at checkout.</p>
     </div>
     <div class="v-grid">
       <div class="v-card fa">
-        <div class="v-icon">🎟️</div>
+        <div class="v-icon">&#127903;&#65039;</div>
         <div class="v-amt">1,000<small>&#3647;</small></div>
-        <p class="v-note">Wellness voucher<br>Valid 3 months &middot; use across several visits</p>
-        <a class="v-btn" data-voucher="1000" href="https://wa.me/66932720050?text=Hi!%20I%20would%20like%20to%20buy%20a%201000%20THB%20voucher" target="_blank" rel="noopener noreferrer">Buy 1,000 &#3647; Voucher</a>
-      </div>
-      <div class="v-card fa">
-        <div class="v-icon">🎫</div>
-        <div class="v-amt">2,000<small>&#3647;</small></div>
-        <p class="v-note">Wellness voucher<br>Valid 3 months &middot; use across several visits</p>
-        <a class="v-btn" data-voucher="2000" href="https://wa.me/66932720050?text=Hi!%20I%20would%20like%20to%20buy%20a%202000%20THB%20voucher" target="_blank" rel="noopener noreferrer">Buy 2,000 &#3647; Voucher</a>
-      </div>
-      <div class="v-card fa v-pop"><span class="v-tag">Most popular</span>
-        <div class="v-icon">🎁</div>
-        <div class="v-amt">3,000<small>&#3647;</small></div>
-        <p class="v-note">Wellness voucher<br>Valid 3 months &middot; use across several visits</p>
-        <a class="v-btn" data-voucher="3000" href="https://wa.me/66932720050?text=Hi!%20I%20would%20like%20to%20buy%20a%203000%20THB%20voucher" target="_blank" rel="noopener noreferrer">Buy 3,000 &#3647; Voucher</a>
-      </div>
-      <div class="v-card fa">
-        <div class="v-icon">✨</div>
-        <div class="v-amt">5,000<small>&#3647;</small></div>
-        <p class="v-note">Wellness voucher<br>Valid 3 months &middot; use across several visits</p>
-        <a class="v-btn" data-voucher="5000" href="https://wa.me/66932720050?text=Hi!%20I%20would%20like%20to%20buy%20a%205000%20THB%20voucher" target="_blank" rel="noopener noreferrer">Buy 5,000 &#3647; Voucher</a>
+        <p class="v-note"><strong>Wellness voucher</strong> &middot; plus small online payment fee<br>Valid 3 months &middot; use across several visits<br>Want more? Just increase the quantity at checkout.</p>
+        <a class="v-btn" id="voucherBuy" href="https://wa.me/66932720050?text=Hi!%20I%20would%20like%20to%20buy%20a%201000%20THB%20voucher.%20Quantity%3A%20" target="_blank" rel="noopener noreferrer">Buy Voucher</a>
       </div>
     </div>
     <div class="v-points fa">
@@ -1152,9 +1129,9 @@ var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.fa').forEach(function(el){ob.observe(el);});
 </script>
 <script>
-/* Voucher Stripe payment links — paste each link between the quotes. Until a link is added, the button opens WhatsApp. */
-var VOUCHER_LINKS={1000:"",2000:"",3000:"",5000:""};
-document.querySelectorAll('[data-voucher]').forEach(function(a){var l=VOUCHER_LINKS[a.getAttribute('data-voucher')];if(l){a.href=l}});
+/* Voucher Stripe payment link — paste it between the quotes. Until then the button opens WhatsApp. */
+var VOUCHER_LINK="";
+if(VOUCHER_LINK){document.getElementById('voucherBuy').href=VOUCHER_LINK}
 </script>
 </body>
 </html>
