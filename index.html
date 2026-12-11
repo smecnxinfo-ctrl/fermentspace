@@ -1129,8 +1129,8 @@ var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.fa').forEach(function(el){ob.observe(el);});
 </script>
 <script>
-/* Voucher Stripe payment link — paste it between the quotes. Until then the button opens WhatsApp. */
-var VOUCHER_LINK="";
+/* Voucher Stripe payment link — paste it between the quotes. Falls back to WhatsApp if empty. */
+var VOUCHER_LINK="https://buy.stripe.com/28E00lfJVa93bec507aVa03";
 if(VOUCHER_LINK){document.getElementById('voucherBuy').href=VOUCHER_LINK}
 </script>
 </body>
