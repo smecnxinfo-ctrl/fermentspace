@@ -728,7 +728,7 @@ footer a:hover{color:#fff}
         <div class="v-icon">&#127903;&#65039;</div>
         <div class="v-amt">1,000<small>&#3647;</small></div>
         <p class="v-note"><strong>Wellness voucher</strong> &middot; plus small online payment fee<br>Valid 3 months &middot; use across several visits<br>Want more? Just increase the quantity at checkout.</p>
-        <a class="v-btn" id="voucherBuy" href="https://wa.me/66932720050?text=Hi!%20I%20would%20like%20to%20buy%20a%201000%20THB%20voucher.%20Quantity%3A%20" target="_blank" rel="noopener noreferrer">Buy Voucher</a>
+        <a class="v-btn" id="voucherBuy" href="https://buy.stripe.com/28E00lfJVa93bec507aVa03" target="_blank" rel="noopener noreferrer">Buy Voucher</a>
       </div>
     </div>
     <div class="v-points fa">
@@ -1127,11 +1127,6 @@ function closeDrawer(){document.getElementById('drawer').classList.remove('open'
 function faq(btn){var item=btn.closest('.faq-item');var o=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});if(!o)item.classList.add('open');}
 var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('v');ob.unobserve(e.target);}});},{threshold:0.08});
 document.querySelectorAll('.fa').forEach(function(el){ob.observe(el);});
-</script>
-<script>
-/* Voucher Stripe payment link — paste it between the quotes. Falls back to WhatsApp if empty. */
-var VOUCHER_LINK="https://buy.stripe.com/28E00lfJVa93bec507aVa03";
-if(VOUCHER_LINK){document.getElementById('voucherBuy').href=VOUCHER_LINK}
 </script>
 </body>
 </html>
