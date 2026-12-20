@@ -298,8 +298,17 @@ nav{
 .v-points{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1.6rem;margin-top:2rem;font-size:.8rem;color:var(--muted)}
 
 .dp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:860px;margin:0 auto 2rem}
-.dp-incl{display:grid;grid-template-columns:repeat(6,1fr);gap:.85rem;text-align:center}
-@media(max-width:720px){.dp-grid{grid-template-columns:repeat(2,1fr)}.dp-incl{grid-template-columns:repeat(3,1fr)}}
+.dp-incl{display:grid;grid-template-columns:repeat(4,1fr);gap:.85rem;text-align:center}
+@media(max-width:720px){.dp-grid{grid-template-columns:repeat(2,1fr)}.dp-incl{gap:.6rem}}
+
+.tu-box{max-width:620px;margin:0 auto 2.5rem;border:1px solid rgba(212,184,150,.45);border-radius:16px;overflow:hidden;background:rgba(255,255,255,.04)}
+.tu-head{background:var(--gold);color:#1a1a1a;font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;text-align:center;padding:.7rem 1rem}
+.tu-cols,.tu-row{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:.5rem;align-items:center;text-align:center;padding:.75rem 1rem}
+.tu-cols{font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:#c8a06a;font-weight:600;border-bottom:1px solid rgba(255,255,255,.1)}
+.tu-row{border-bottom:1px solid rgba(255,255,255,.08);color:#fff;font-size:.92rem}
+.tu-bonus{color:var(--gold);font-weight:600}
+.tu-credit{background:var(--gold);color:#1a1a1a;font-weight:700;border-radius:10px;padding:.4rem .5rem;font-size:.88rem}
+.tu-note{font-size:.72rem;line-height:1.7;color:rgba(255,255,255,.5);text-align:center;padding:.9rem 1.2rem 1rem}
 
 /* ────────────────── BAND ────────────────── */
 .band{
@@ -470,7 +479,7 @@ footer a:hover{color:#fff}
    "name": "How much is the day pass and what’s included?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "The day pass is ฿300 per person (members ฿250, children over 100 cm ฿200, children under 100 cm free). Annual membership is ฿500. It includes the Finnish sauna, herbal steam room, ice bath cold plunge, outdoor lakeside pool and community spaces for the whole day. Red light therapy, yoga, breathwork, the tea workshop and glassmaking are booked separately."
+    "text": "The day pass is ฿300 per person (members ฿250, children over 100 cm ฿200, children under 100 cm free). Annual membership is ฿500. It includes the Finnish sauna, herbal steam room, ice bath cold plunge, red light therapy, pool, mini gym, mini pickleball court and community spaces for the whole day. Yoga, breathwork, the tea workshop and glassmaking are booked separately."
    }
   },
   {
@@ -699,11 +708,13 @@ footer a:hover{color:#fff}
     <div class="fa" style="max-width:680px;margin:0 auto 2rem">
       <p style="text-align:center;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#c8a06a;margin-bottom:1.2rem;font-weight:600">What&rsquo;s Included</p>
       <div class="dp-incl">
-        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#129494;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Dry<br>Sauna</div></div>
-        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#10052;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Ice<br>Bath</div></div>
+        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#129494;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Finnish<br>Sauna</div></div>
+        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#10052;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Ice<br>Baths</div></div>
         <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#127807;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Herbal<br>Steam Room</div></div>
-        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#127946;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Outdoor<br>Pool</div></div>
-        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#127807;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Wellness<br>Lifestyle</div></div>
+        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#128308;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Red Light<br>Therapy</div></div>
+        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#127946;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Pool</div></div>
+        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#127947;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Mini<br>Gym</div></div>
+        <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#127934;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Mini Pickleball<br>Court</div></div>
         <div><div style="font-size:1.4rem;margin-bottom:.4rem">&#128106;</div><div style="font-size:.72rem;color:rgba(255,255,255,.7);line-height:1.4">Community<br>Space</div></div>
       </div>
     </div>
@@ -715,6 +726,16 @@ footer a:hover{color:#fff}
         Buy Day Pass Online
       </a>
       <p style="color:rgba(255,255,255,.45);font-size:.75rem;margin-top:.6rem">Secure payment &middot; Show confirmation on arrival</p>
+    </div>
+
+    <!-- top up & save -->
+    <div class="fa tu-box">
+      <div class="tu-head">Top Up &amp; Save</div>
+      <div class="tu-cols"><span>Top up</span><span>Bonus</span><span>Credits</span></div>
+        <div class="tu-row"><span class="tu-top">Top up &#3647;3,000</span><span class="tu-bonus">+&#3647;300</span><span class="tu-credit">3,300 THB</span></div>
+        <div class="tu-row"><span class="tu-top">Top up &#3647;5,000</span><span class="tu-bonus">+&#3647;600</span><span class="tu-credit">5,600 THB</span></div>
+        <div class="tu-row"><span class="tu-top">Top up &#3647;10,000</span><span class="tu-bonus">+&#3647;1,500</span><span class="tu-credit">11,500 THB</span></div>
+      <p class="tu-note">Credit is valid for 12 months from your last top-up. Bonus credit has no cash value and is non-refundable. Credit is non-transferable.</p>
     </div>
 
     <!-- hours + CTA -->
@@ -1016,7 +1037,7 @@ footer a:hover{color:#fff}
       <div class="faq-body"><p>No booking needed &mdash; just walk in. We&rsquo;re open <strong>Thursday to Tuesday, 11:00 AM &ndash; 7:00 PM</strong> (closed Wednesday).</p></div></div>
 
       <div class="faq-item"><button class="faq-btn" onclick="faq(this)">How much is the day pass and what&rsquo;s included?<span class="faq-icon">+</span></button>
-      <div class="faq-body"><p>The day pass is <strong>&#3647;300 per person</strong> (members &#3647;250, children over 100 cm &#3647;200, children under 100 cm free). <strong>Annual membership is &#3647;500.</strong> It includes the Finnish sauna, herbal steam room, ice bath cold plunge, outdoor lakeside pool and community spaces for the whole day. Red light therapy, yoga, breathwork, the tea workshop and glassmaking are booked separately.</p></div></div>
+      <div class="faq-body"><p>The day pass is <strong>&#3647;300 per person</strong> (members &#3647;250, children over 100 cm &#3647;200, children under 100 cm free). <strong>Annual membership is &#3647;500.</strong> It includes the Finnish sauna, herbal steam room, ice bath cold plunge, red light therapy, pool, mini gym, mini pickleball court and community spaces for the whole day. Yoga, breathwork, the tea workshop and glassmaking are booked separately.</p></div></div>
 
       <div class="faq-item"><button class="faq-btn" onclick="faq(this)">I&rsquo;ve never done a sauna or ice bath. Is it OK for beginners?<span class="faq-icon">+</span></button>
       <div class="faq-body"><p>Yes &mdash; most of our guests are beginners. Start gently: a short sauna session, a quick cool-down, then a brief dip in the ice bath, and repeat a couple of rounds. Drink plenty of water and listen to your body. If you are pregnant or have a heart condition, high blood pressure or another medical concern, please check with your doctor before using the sauna or ice bath.</p></div></div>
